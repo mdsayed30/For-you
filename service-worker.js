@@ -6,11 +6,11 @@
    * An update never switches on its own while the app is open: the page shows "New update available", and only "Update now" (or the next
      time the app is opened from scratch) activates it. Only caches that start with this app's PREFIX are ever touched (Owner and Visitor are separate).
    * Supabase and every other origin are never intercepted. localStorage / IndexedDB (voice queue, notebook, session) are never touched. */
-const VERSION = 'rcdcee041d4';
+const VERSION = 'r08ab20d4ac';
 const PREFIX = 'giftbox-visitor-';
 const CACHE_NAME = PREFIX + VERSION;
-const CORE_RE = /^\.\/(index\.html|manifest\.json|icons\/icon-(192|512|512-maskable)\.png)$/;
-const FALLBACK = ['./index.html', './manifest.json', './icons/icon-192.png', './icons/icon-512.png', './icons/icon-512-maskable.png'];
+const CORE_RE = /^\.\/(index\.html|manifest\.json|icon-(192|512|512-maskable)\.png)$/;
+const FALLBACK = ['./index.html', './manifest.json', './icon-192.png', './icon-512.png', './icon-512-maskable.png'];
 const FONT_HOSTS = ['fonts.googleapis.com', 'fonts.gstatic.com'];
 
 async function loadManifest() {

@@ -2,13 +2,13 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="gb-version" content="rcdcee041d4">
+<meta name="gb-version" content="r08ab20d4ac">
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
 <meta name="theme-color" content="#1F1030">
 <title>ONLY FOR YOU</title>
 <link rel="manifest" href="./manifest.json">
-<link rel="icon" type="image/png" href="./icons/icon-192.png">
-<link rel="apple-touch-icon" href="./icons/icon-192.png">
+<link rel="icon" type="image/png" href="./icon-192.png">
+<link rel="apple-touch-icon" href="./icon-192.png">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
@@ -22,7 +22,7 @@ window.addEventListener("appinstalled",function(){window.__gbBip=null;window.__g
 <script>/* V12: photos live inside this page (decoded one at a time, only when needed) so they show even without the photos folder */
 (function(){var D=null,U={},r=document.documentElement;
 function load(){if(D)return;try{var e=document.getElementById("ph-data");D=JSON.parse(e.textContent)}catch(x){D={}}}
-window.PH=function(n){if(U[n])return U[n];load();if(D[n]){try{var s=atob(D[n]),a=new Uint8Array(s.length);for(var i=0;i<s.length;i++)a[i]=s.charCodeAt(i);U[n]=URL.createObjectURL(new Blob([a],{type:"image/jpeg"}));return U[n]}catch(x){}}return "photos/"+n+".jpg"};
+window.PH=function(n){if(U[n])return U[n];load();if(D[n]){try{var s=atob(D[n]),a=new Uint8Array(s.length);for(var i=0;i<s.length;i++)a[i]=s.charCodeAt(i);U[n]=URL.createObjectURL(new Blob([a],{type:"image/jpeg"}));return U[n]}catch(x){}}return ""+n+".jpg"};
 window.__PHU=U;
 var css=["bf-night","bf-sunrise","bf-sky","spare-nightblue","library-room"];
 function setCss(){css.forEach(function(k){r.style.setProperty("--ph-"+k,"url("+PH(k)+")")})}
